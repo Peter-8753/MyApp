@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/Assets/CSS/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="time">
+        <span id="hora">00</span><span class="descricao">Hora</span>
+      </div>
+      <div class="time">
+        <span id="minuto">00</span><span class="descricao">Minuto</span>
+      </div>
+      <div class="time">
+        <span id="segundo">00</span><span class="descricao">Segundos</span>
+      </div>
+    </div>
+    <script>
+      function actualizar() {
+        const hora = document.querySelector("#hora");
+        const minuto = document.querySelector("#minuto");
+        const segundo = document.querySelector("#segundo");
+        const time = new Date();
+        hora.textContent = time.getHours();
+        minuto.textContent = time.getMinutes();
+        segundo.textContent = time.getSeconds();
+      }
+      actualizar();
+      setInterval(actualizar, 1000);
+    </script>
+  </body>
+</html>
